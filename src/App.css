@@ -1,0 +1,318 @@
+/* App Layout */
+.app {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-header {
+  background: var(--primary);
+  color: white;
+  padding: 16px 20px;
+  text-align: center;
+}
+
+.app-header h1 {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0;
+  cursor: pointer;
+  color: white;
+}
+
+.app-main {
+  flex: 1;
+  padding: 20px;
+}
+
+/* Page */
+.page {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.page-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.page-header h2 {
+  font-size: 20px;
+  margin: 0;
+  color: var(--text-heading);
+}
+
+.back-btn {
+  background: none;
+  color: var(--primary);
+  font-size: 16px;
+  padding: 4px 0;
+}
+
+.section-title {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-light);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+/* Balance Card */
+.balance-card {
+  background: linear-gradient(135deg, var(--primary), var(--primary-light));
+  color: white;
+  border-radius: 16px;
+  padding: 32px 24px;
+  text-align: center;
+  box-shadow: var(--shadow-lg);
+}
+
+.balance-label {
+  font-size: 14px;
+  opacity: 0.9;
+  margin-bottom: 8px;
+}
+
+.balance-amount {
+  font-size: 36px;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+/* Menu Grid */
+.menu-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+}
+
+.menu-item {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 24px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--text-heading);
+  box-shadow: var(--shadow);
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.menu-item:active {
+  transform: scale(0.97);
+}
+
+.menu-icon {
+  font-size: 28px;
+}
+
+/* Charge Grid */
+.charge-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.charge-option {
+  background: var(--card-bg);
+  border: 2px solid var(--border);
+  border-radius: 12px;
+  padding: 16px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.charge-option.selected {
+  border-color: var(--primary);
+  background: var(--primary-bg);
+}
+
+.charge-amount {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-heading);
+}
+
+.charge-points {
+  font-size: 13px;
+  color: var(--primary);
+  font-weight: 500;
+}
+
+/* Payment Methods */
+.payment-methods {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.method-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.method-btn {
+  background: var(--card-bg);
+  border: 2px solid var(--border);
+  border-radius: 10px;
+  padding: 14px;
+  font-size: 15px;
+  font-weight: 500;
+  color: var(--text-heading);
+  transition: border-color 0.2s;
+}
+
+.method-btn.selected {
+  border-color: var(--primary);
+  background: var(--primary-bg);
+}
+
+/* Buttons */
+.pay-btn {
+  background: var(--primary);
+  color: white;
+  border-radius: 12px;
+  padding: 16px;
+  font-size: 16px;
+  font-weight: 600;
+  width: 100%;
+  transition: opacity 0.2s;
+}
+
+.pay-btn:active {
+  opacity: 0.85;
+}
+
+.cancel-btn {
+  background: none;
+  color: var(--text-light);
+  padding: 12px;
+  font-size: 15px;
+  width: 100%;
+}
+
+/* Confirm Box */
+.confirm-box,
+.done-box {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  text-align: center;
+}
+
+.confirm-box h3,
+.done-box h3 {
+  font-size: 18px;
+  color: var(--text-heading);
+  margin: 0;
+}
+
+.confirm-detail p {
+  margin: 4px 0;
+  font-size: 15px;
+}
+
+.confirm-notice {
+  font-size: 13px;
+  color: var(--text-light);
+  line-height: 1.5;
+}
+
+.done-icon {
+  font-size: 48px;
+}
+
+/* History */
+.history-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.history-item {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: var(--shadow);
+}
+
+.history-info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.history-method {
+  font-size: 14px;
+  font-weight: 500;
+}
+
+.history-date {
+  font-size: 12px;
+  color: var(--text-light);
+}
+
+.history-detail {
+  flex: 1;
+  text-align: right;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.history-amount {
+  font-size: 14px;
+  color: var(--text-light);
+}
+
+.history-points {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--success);
+}
+
+.history-status {
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+.history-status.confirmed {
+  background: rgba(16, 185, 129, 0.1);
+  color: var(--success);
+}
+
+.history-status.pending {
+  background: rgba(245, 158, 11, 0.1);
+  color: var(--warning);
+}
+
+/* Empty State */
+.empty-state {
+  text-align: center;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  color: var(--text-light);
+}
